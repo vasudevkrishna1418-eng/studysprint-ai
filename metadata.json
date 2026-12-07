@@ -1,0 +1,8 @@
+{
+  "name": "StudySprint AI",
+  "description": "Your Learning Intelligence System — track daily study sessions, analyze rolling 7-day progress, detect neglected subjects, and prioritize revision with a transparent Study Signal Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
